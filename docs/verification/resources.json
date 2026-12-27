@@ -1,0 +1,66 @@
+{
+  "elapsed_s": 1063.74,
+  "max_rss_kib": 9738572,
+  "max_sum_pss_kib": 9746822,
+  "max_sum_rss_kib": 15742464,
+  "members": {
+    "bash": {
+      "first_s": 1.0,
+      "last_s": 1062.77,
+      "max_rss_kib": 3576
+    },
+    "bwrap": {
+      "first_s": 811.23,
+      "last_s": 1062.77,
+      "max_rss_kib": 1884
+    },
+    "con-ron": {
+      "first_s": 901.28,
+      "last_s": 922.51,
+      "max_rss_kib": 488576
+    },
+    "git": {
+      "first_s": 1.0,
+      "last_s": 812.24,
+      "max_rss_kib": 7112
+    },
+    "lake": {
+      "first_s": 1.0,
+      "last_s": 1062.77,
+      "max_rss_kib": 1219860
+    },
+    "lean": {
+      "first_s": 2.02,
+      "last_s": 810.0,
+      "max_rss_kib": 9738104
+    },
+    "leanchecker": {
+      "first_s": 923.52,
+      "last_s": 1062.77,
+      "max_rss_kib": 1034784
+    },
+    "leanexport": {
+      "first_s": 817.35,
+      "last_s": 867.95,
+      "max_rss_kib": 7224228
+    },
+    "python3": {
+      "first_s": 1.0,
+      "last_s": 810.0,
+      "max_rss_kib": 20156
+    },
+    "tee": {
+      "first_s": 811.23,
+      "last_s": 1062.77,
+      "max_rss_kib": 1572
+    },
+    "verify.sh": {
+      "first_s": 0.0,
+      "last_s": 0.0,
+      "max_rss_kib": 2012
+    }
+  },
+  "samples": 859,
+  "status": 0,
+  "utc_start": "2026-12-26T14:50:40Z"
+}

@@ -1,0 +1,749 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Normal Fourier Conduction in One- and Two-Dimensional Autonomous Canonical Lattices",
+    "description": "We construct an autonomous, deterministic, nearest-neighbor canonical lattice dynamical system in spatial dimensions d = 1 and d = 2 (no random noise, external heat baths, externally imposed disorder, or time-dependent forcing) and prove volume-first open-circuit Fourier transport, full-energy Gaussian heat diffusion, and macroscopic Fourier currents across forty comparison targets in Lean 4.36.0. Each cell i of a periodic torus of side lengths L_j >= 3 (or of Z^d) carries two positive port momenta p_{i,A}, p_{i,B} (both active in energy exchange, with total Hamiltonian H = sum_i (p_{i,A} + p_{i,B}) on finite tori), a lifted clock height a_i with nearest-neighbor constraint |a_{i+e_j} - a_i| < 1/64 (theta_i = -a_i mod 2), an oscillator phase phi_i mod 1, 2d internal canonical pairs (u_e, v_e) in (0, 1)^2, and static canonical edge pairs on rectangles of area exp(-W(a_{i+e_j} - a_i)) with W(x) = x^2 / ((1/64)^2 - x^2). At scheduled times a_i + m + (2j + k)/(2d) (m in Z, 0 <= j < d, k in {0, 1}), an explicit reversible, energy-conserving, locally symplectic scattering map exchanges A_i with B_i (k = 0) or B_{i+e_j} (k = 1) using dyadic momentum partitions and telescoping row weights whose first two conditional moments match (x + y)/2 and (x + y)^2/3 for almost every incoming momentum pair, while a smooth compactly supported pulse g on [-1/32, 1/32] interpolates cell energies e_i = e_{i,A} + e_{i,B} with sum_i e_i = H identically, real canonical oscillator variables X_i, P_i satisfying pi(X_i^2 + P_i^2) = e_{i,B} and {X_i, P_j} = delta_{ij}, and bond heat currents j_{i,j} = {e_{i+e_j}, e_i} obeying the exact continuity equation at every real time. Off the singular partition walls, we construct on finite tori a Hausdorff second-countable smooth Darboux atlas, prove uniqueness of Hamilton paths from any single time, identify pushed chart volume with Lebesgue measure, construct exact Liouville-normalized constant- and local-temperature Gibbs ensembles, and establish almost-sure global two-sided completeness on one common full-measure set across all short height fields and all real times (canonical_scattering, complete_sections, autonomous_flow, gibbs_flow, full_group, local_absolute_continuity, canonical_manifold, unique_trajectory, chart_volume, liouville_gibbs, infinite_gibbs, infinite_preparation). At equilibrium, we classify all real-valued measurable first integrals almost surely as G(D, H) on periodic boxes and as G(D) on the infinite lattice, characterize the invariant subspace of the per-volume L^2 local fluctuation completion as R(H - 2VT) plus static environmental representatives (including bounded Borel window readings and L^2 readings with converging second moments via finite-window total-variation convergence), and prove that both heat and finite-strength stretch currents have zero cross-correlations at all times and are asymptotically orthogonal to all invariant fluctuations, including arbitrary bounded nonlocal invariant families (heat_capacity, finite_integrals, local_equilibrium, fixed_subspace, no_invariant_current, all_invariant_fields). Sending all side lengths L_j -> infinity independently first at any fixed T > 0, zero stretch compensation minimizes the response whether minimization precedes or follows the thermodynamic limit, with vanishing limiting mean-square stretch strength uniquely optimal at every s > 0 while the penalty vanishes as s -> 0+ for every finite limiting strength; we prove exact heat capacity 2 per cell (zero static contribution), zero open thermal Drude weight D_th^open = 0, exact open conductivity tensor kappa_th^open = I_d / 2 with explicit rate |kappa_h(s) - ||h||^2/2| <= (35/2) sqrt(s) ||h||^2 (0 < s <= 1), ordinary non-Abel Green-Kubo integrals for ordered direction pairs, and real-frequency limits in the order volume -> s -> 0+ -> omega -> 0+ with uniform convergence of ordinary oscillatory partial integrals on [0, 1/2] (open_constraints, open_fourier, green_kubo, real_frequency, open_minimum, stretch_spectrum). Finally, we prove volume-first diffusive convergence of the connected full-energy equilibrium structure factor divided by T^2 to 2 exp(-||k||^2 tau / 4) for all tau >= 0 and k in R^d (structure_factor, iterated_heat_kernel), the classical heat equation d_tau Theta = (1/4) Delta Theta on tau > 0 with Theta(., 0) = T_0 for bounded continuous initial profiles (heat_equation), and mean-square convergence under exact local Gibbs laws (for uniformly positive bounded Lipschitz T_0) of empirical energy density to 2 Theta and distributed integrated heat flux to -(1/2) grad V_tau against continuous compactly supported tests, together with single-bond integrated heat flux in 1D and oriented finite-segment heat flux in 2D with vanishing stretch flux uniformly across signed probes, plus separate inner volume limits of the mean-square errors for compact perturbations of a constant and smooth width-1 cutoff regularizations (diffusion, distributed_current, bond_current, crossings, segment_current, iterated_tests, iterated_bond, iterated_segment, smooth_cutoff, cutoff_tests, cutoff_bond, cutoff_segment, uniform_stretch). All forty targets in PureHeat.Main depend only on Lean's three standard axioms and are verified locally on Linux by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Normal Fourier Conduction in One- and Two-Dimensional Autonomous Canonical Lattices",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained mathematical construction and proof developed directly in Lean 4.36.0 from the dyadic reversible canonical scattering map, smooth physical pulse interpolation, and Liouville-Gibbs measures. The complete proof architecture and module map are documented in README.md, docs/Proof.md, and docs/Modules.md."
+    },
+    {
+      "title": "Markoff Random Processes and the Statistical Mechanics of Time-Dependent Phenomena. II. Irreversible Processes in Fluids",
+      "authors": [
+        {
+          "name": "Melville S. Green"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1063/1.1740082",
+      "location": "Journal of Chemical Physics 22, 398-413 (1954)",
+      "note": "Foundational correlation-function formulation of linear transport coefficients. No external result is assumed as an axiom."
+    },
+    {
+      "title": "Statistical-Mechanical Theory of Irreversible Processes. II. Response to Thermal Disturbance",
+      "authors": [
+        {
+          "name": "Ryogo Kubo"
+        },
+        {
+          "name": "Mario Yokota"
+        },
+        {
+          "name": "Sadao Nakajima"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1143/JPSJ.12.1203",
+      "location": "Journal of the Physical Society of Japan 12, 1203-1211 (1957)",
+      "note": "Foundational linear-response formulation of thermal conductivity via equilibrium energy-current correlations. Here all Green-Kubo integrals and real-frequency limits are proved directly from the microscopic dynamics."
+    },
+    {
+      "title": "Heat flow in an exactly solvable model",
+      "authors": [
+        {
+          "name": "Claude Kipnis"
+        },
+        {
+          "name": "Carlo Marchioro"
+        },
+        {
+          "name": "Errico Presutti"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01011740",
+      "location": "Journal of Statistical Physics 27, 65-74 (1982)",
+      "note": "Classic stochastic microscopic lattice model establishing Fourier's law via random energy redistribution. By contrast, the present model is fully deterministic and autonomous on a canonical phase space."
+    },
+    {
+      "title": "Fourier's Law: A Challenge to Theorists",
+      "authors": [
+        {
+          "name": "Federico Bonetto"
+        },
+        {
+          "name": "Joel L. Lebowitz"
+        },
+        {
+          "name": "Luc Rey-Bellet"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1142/9781848160224_0008",
+      "location": "Mathematical Physics 2000, pp. 128-150 (2000); arXiv:math-ph/0002052",
+      "note": "Canonical formulation of the problem of deriving Fourier's law rigorously from deterministic Hamiltonian lattice dynamics. No result from this survey is assumed."
+    },
+    {
+      "title": "Thermal conduction in classical low-dimensional lattices",
+      "authors": [
+        {
+          "name": "Stefano Lepri"
+        },
+        {
+          "name": "Roberto Livi"
+        },
+        {
+          "name": "Antonio Politi"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/S0370-1573(02)00558-6",
+      "location": "Physics Reports 377, 1-80 (2003)",
+      "note": "Review of anomalous thermal conduction in 1D and 2D classical lattices. No result from this review is assumed."
+    },
+    {
+      "title": "Fourier's Law for a Microscopic Model of Heat Conduction",
+      "authors": [
+        {
+          "name": "Cédric Bernardin"
+        },
+        {
+          "name": "Stefano Olla"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s10955-005-7578-9",
+      "location": "Journal of Statistical Physics 121, 271-289 (2005)",
+      "note": "Background reference on stochastic energy-conserving perturbations of oscillator chains yielding finite thermal conductivity. No result is assumed."
+    },
+    {
+      "title": "Current fluctuations for anharmonic chains in thermal equilibrium",
+      "authors": [
+        {
+          "name": "Christian B. Mendl"
+        },
+        {
+          "name": "Herbert Spohn"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1088/1742-5468/2015/03/P03007",
+      "location": "Journal of Statistical Mechanics: Theory and Experiment 2015, P03007 (2015); arXiv:1412.4609",
+      "note": "Background reference on Green-Kubo transport projections and open-circuit thermal conductivity in multicomponent chains (Section 2.2). No theorem from this paper is assumed."
+    },
+    {
+      "title": "Theory and Numerical Simulation of Heat Transport in Multicomponent Systems",
+      "authors": [
+        {
+          "name": "Riccardo Bertossa"
+        },
+        {
+          "name": "Federico Grasselli"
+        },
+        {
+          "name": "Loris Ercole"
+        },
+        {
+          "name": "Stefano Baroni"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.122.255901",
+      "location": "Physical Review Letters 122, 255901 (2019); arXiv:1808.03341",
+      "note": "Background reference on multicomponent Schur-complement open-circuit thermal conductivity eliminating convective fluxes. No result is assumed."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/kagome-plateau-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization whose local Lake declaration-comparison diagnostic layout informed scripts/Inventory.lean and scripts/Interface.lean. All mathematical definitions and proofs in Heat/, Challenge.lean, and Solution.lean are independent."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82C05",
+      "82C70"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, verification scripts, and documentation.",
+        "prompting_notes": "The author specified the autonomous canonical lattice model, open-circuit Green-Kubo and diffusion targets, analytical proof architecture, and verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All 40 comparison targets in PureHeat.Main (Solution.lean) and all 615 solution modules (Solution.lean and 614 modules under Heat/) are proved with zero sorry placeholders and no proof module importing Challenge.lean. Challenge.lean contains exactly 40 intentional statement placeholders (one per target in comparator.json), excluded from proof sorry counts.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "PureHeat.Main.canonical_scattering",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.complete_sections",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.autonomous_flow",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.gibbs_flow",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.heat_capacity",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.open_constraints",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.open_fourier",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.diffusion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.heat_equation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.structure_factor",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.distributed_current",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.bond_current",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.crossings",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.segment_current",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.green_kubo",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.real_frequency",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.iterated_heat_kernel",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.fixed_subspace",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.local_absolute_continuity",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.full_group",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.no_invariant_current",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.open_minimum",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.stretch_spectrum",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.iterated_tests",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.iterated_bond",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.iterated_segment",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.canonical_manifold",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.liouville_gibbs",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.infinite_gibbs",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.smooth_cutoff",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.cutoff_tests",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.cutoff_bond",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.cutoff_segment",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.uniform_stretch",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.unique_trajectory",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.chart_volume",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.all_invariant_fields",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.local_equilibrium",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.infinite_preparation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "PureHeat.Main.finite_integrals",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Units set lattice spacing, per-axis scattering period, and Boltzmann's constant k_B to 1. Right-continuous sections are used at simultaneous collision times (Clock.hit uses half-open intervals (t, t + u]), so exact return times lie on the outgoing side of the chart transition. Totalization conventions outside the regular domain are purely measurable extensions for integration and carry no dynamical claim on singular walls: Gate.scatter defaults to flip outside Gate.regular (the open scattering tiles), Lattice.vel defaults to 0 outside the full-measure regular set safe, Mechanics.asLift defaults to 0 outside short height fields (unused on Mechanics.inside), and Charges.fenced clips readings to [-1, 1] (exact on all in-range physical observables). Choice operators in Gate.scatter and Wiring.write are proved single-valued on regular configurations (Heat/Tile.lean and Heat/Schedule.lean). Every limUnder and sInf value in public statements (bulkC, ordered, bulkHeat, harmonic, openK, boxInf, bulkOpen, vLimit) is paired with an explicit Tendsto or IsLeast theorem, and Stats.Accuracy explicitly includes MemLp f 2 mu. In heat_equation, differentiability of both first and second spatial partial derivatives is explicitly stated alongside HasDerivAt; no Lipschitz bound is assumed for heat_equation itself, whereas diffusive scaling theorems assume bounded positive Lipschitz profiles (Gibbs.Range and SlopeBound). The volume filter volumes d sends every torus side length L_j >= 3 to infinity independently without aspect-ratio restrictions. For general uncut bounded positive Lipschitz profiles T, MeanSquare proves the nested volume-first statement (for all eps > 0, eventually in R, eventually in volumes d); separate existence of the inner volume limit of mean-square error at every fixed R > 0 is proved for compact perturbations of a constant (Iterated: iterated_tests, iterated_bond, iterated_segment) and for smooth width-1 cutoff regularizations A_R matching T on ||x|| <= R^2 and constant b on ||x|| >= R^2 + 1 (Ordered: smooth_cutoff, cutoff_tests, cutoff_bond, cutoff_segment). Oriented 2D segments Cut.Segment exclude tangential directions (sideTotal = 0 when normal_j = 0), use the longitudinal half-open interval [0, L), and break lattice-vertex ties toward the normal direction (Cut.touches). Real-frequency boundary values on [0, 1/2] and ordinary Green-Kubo integrals are proved directly without assuming absolute integrability on [0, infinity) or a spectral-measure representation. Non-claims: no completeness across singular walls, no constant-mass potential-only crystal, no stability under general perturbations, no boundary-bath nonequilibrium steady state, no general local Gibbsification, and no uniqueness of fixed-R angular Gibbs states for general uncut non-constant temperature profiles."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified locally on x86_64 Linux on 2026-12-26 UTC via a single clean parallel pass (VERIFY_JOBS=4 python3 -B scripts/profile.py; 1,063.74 s elapsed, peak process-tree PSS 9.30 GiB, exit status 0) auditing all 615 solution modules, 6,909 local Solution declarations, 544 Challenge model declarations, 40 exact theorem types, and dual-kernel Lake Comparator replay (con-ron --jobs=2 --verified accepting 71,074 exported declarations in ~21.23 s and Lean's default kernel accepting the same export in ~139.25 s). All 616 mathematical Lean files (Challenge.lean, Solution.lean, 614 Heat/*.lean) and scripts/Interface.lean are byte-for-byte identical to the VM-verified snapshot; one comment line in scripts/Inventory.lean was updated for standalone provenance. These records constitute a local self-assessment rather than independent peer review or a hosted Palomar runner verdict. See docs/Verification.md."
+  },
+  "alignment": {
+    "targets": [
+      "PureHeat.Main.canonical_scattering",
+      "PureHeat.Main.complete_sections",
+      "PureHeat.Main.autonomous_flow",
+      "PureHeat.Main.gibbs_flow",
+      "PureHeat.Main.heat_capacity",
+      "PureHeat.Main.open_constraints",
+      "PureHeat.Main.open_fourier",
+      "PureHeat.Main.diffusion",
+      "PureHeat.Main.heat_equation",
+      "PureHeat.Main.structure_factor",
+      "PureHeat.Main.distributed_current",
+      "PureHeat.Main.bond_current",
+      "PureHeat.Main.crossings",
+      "PureHeat.Main.segment_current",
+      "PureHeat.Main.green_kubo",
+      "PureHeat.Main.real_frequency",
+      "PureHeat.Main.iterated_heat_kernel",
+      "PureHeat.Main.fixed_subspace",
+      "PureHeat.Main.local_absolute_continuity",
+      "PureHeat.Main.full_group",
+      "PureHeat.Main.no_invariant_current",
+      "PureHeat.Main.open_minimum",
+      "PureHeat.Main.stretch_spectrum",
+      "PureHeat.Main.iterated_tests",
+      "PureHeat.Main.iterated_bond",
+      "PureHeat.Main.iterated_segment",
+      "PureHeat.Main.canonical_manifold",
+      "PureHeat.Main.liouville_gibbs",
+      "PureHeat.Main.infinite_gibbs",
+      "PureHeat.Main.smooth_cutoff",
+      "PureHeat.Main.cutoff_tests",
+      "PureHeat.Main.cutoff_bond",
+      "PureHeat.Main.cutoff_segment",
+      "PureHeat.Main.uniform_stretch",
+      "PureHeat.Main.unique_trajectory",
+      "PureHeat.Main.chart_volume",
+      "PureHeat.Main.all_invariant_fields",
+      "PureHeat.Main.local_equilibrium",
+      "PureHeat.Main.infinite_preparation",
+      "PureHeat.Main.finite_integrals"
+    ]
+  }
+}

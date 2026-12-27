@@ -1,0 +1,54 @@
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Replayed Challenge
+warning: Challenge.lean:735:8: declaration uses `sorry`
+warning: Challenge.lean:741:8: declaration uses `sorry`
+warning: Challenge.lean:746:8: declaration uses `sorry`
+warning: Challenge.lean:754:8: declaration uses `sorry`
+warning: Challenge.lean:759:8: declaration uses `sorry`
+warning: Challenge.lean:766:8: declaration uses `sorry`
+warning: Challenge.lean:773:8: declaration uses `sorry`
+warning: Challenge.lean:779:8: declaration uses `sorry`
+warning: Challenge.lean:786:8: declaration uses `sorry`
+warning: Challenge.lean:793:8: declaration uses `sorry`
+warning: Challenge.lean:797:8: declaration uses `sorry`
+warning: Challenge.lean:804:8: declaration uses `sorry`
+warning: Challenge.lean:811:8: declaration uses `sorry`
+warning: Challenge.lean:814:8: declaration uses `sorry`
+warning: Challenge.lean:819:8: declaration uses `sorry`
+warning: Challenge.lean:823:8: declaration uses `sorry`
+warning: Challenge.lean:831:8: declaration uses `sorry`
+warning: Challenge.lean:836:8: declaration uses `sorry`
+warning: Challenge.lean:844:8: declaration uses `sorry`
+warning: Challenge.lean:852:8: declaration uses `sorry`
+warning: Challenge.lean:857:8: declaration uses `sorry`
+warning: Challenge.lean:862:8: declaration uses `sorry`
+warning: Challenge.lean:870:8: declaration uses `sorry`
+warning: Challenge.lean:879:8: declaration uses `sorry`
+warning: Challenge.lean:886:8: declaration uses `sorry`
+warning: Challenge.lean:892:8: declaration uses `sorry`
+warning: Challenge.lean:897:8: declaration uses `sorry`
+warning: Challenge.lean:899:8: declaration uses `sorry`
+warning: Challenge.lean:914:8: declaration uses `sorry`
+warning: Challenge.lean:922:8: declaration uses `sorry`
+warning: Challenge.lean:925:8: declaration uses `sorry`
+warning: Challenge.lean:932:8: declaration uses `sorry`
+warning: Challenge.lean:938:8: declaration uses `sorry`
+warning: Challenge.lean:943:8: declaration uses `sorry`
+warning: Challenge.lean:949:8: declaration uses `sorry`
+warning: Challenge.lean:955:8: declaration uses `sorry`
+warning: Challenge.lean:961:8: declaration uses `sorry`
+warning: Challenge.lean:966:8: declaration uses `sorry`
+warning: Challenge.lean:977:8: declaration uses `sorry`
+warning: Challenge.lean:994:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PureHeat.Main.canonical_scattering, PureHeat.Main.complete_sections, PureHeat.Main.autonomous_flow, PureHeat.Main.gibbs_flow, PureHeat.Main.heat_capacity, PureHeat.Main.open_constraints, PureHeat.Main.open_fourier, PureHeat.Main.diffusion, PureHeat.Main.heat_equation, PureHeat.Main.structure_factor, PureHeat.Main.distributed_current, PureHeat.Main.bond_current, PureHeat.Main.crossings, PureHeat.Main.segment_current, PureHeat.Main.green_kubo, PureHeat.Main.real_frequency, PureHeat.Main.iterated_heat_kernel, PureHeat.Main.fixed_subspace, PureHeat.Main.local_absolute_continuity, PureHeat.Main.full_group, PureHeat.Main.no_invariant_current, PureHeat.Main.open_minimum, PureHeat.Main.stretch_spectrum, PureHeat.Main.iterated_tests, PureHeat.Main.iterated_bond, PureHeat.Main.iterated_segment, PureHeat.Main.canonical_manifold, PureHeat.Main.liouville_gibbs, PureHeat.Main.infinite_gibbs, PureHeat.Main.smooth_cutoff, PureHeat.Main.cutoff_tests, PureHeat.Main.cutoff_bond, PureHeat.Main.cutoff_segment, PureHeat.Main.uniform_stretch, PureHeat.Main.unique_trajectory, PureHeat.Main.chart_volume, PureHeat.Main.all_invariant_fields, PureHeat.Main.local_equilibrium, PureHeat.Main.infinite_preparation, PureHeat.Main.finite_integrals, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (19480 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PureHeat.Main.canonical_scattering, PureHeat.Main.complete_sections, PureHeat.Main.autonomous_flow, PureHeat.Main.gibbs_flow, PureHeat.Main.heat_capacity, PureHeat.Main.open_constraints, PureHeat.Main.open_fourier, PureHeat.Main.diffusion, PureHeat.Main.heat_equation, PureHeat.Main.structure_factor, PureHeat.Main.distributed_current, PureHeat.Main.bond_current, PureHeat.Main.crossings, PureHeat.Main.segment_current, PureHeat.Main.green_kubo, PureHeat.Main.real_frequency, PureHeat.Main.iterated_heat_kernel, PureHeat.Main.fixed_subspace, PureHeat.Main.local_absolute_continuity, PureHeat.Main.full_group, PureHeat.Main.no_invariant_current, PureHeat.Main.open_minimum, PureHeat.Main.stretch_spectrum, PureHeat.Main.iterated_tests, PureHeat.Main.iterated_bond, PureHeat.Main.iterated_segment, PureHeat.Main.canonical_manifold, PureHeat.Main.liouville_gibbs, PureHeat.Main.infinite_gibbs, PureHeat.Main.smooth_cutoff, PureHeat.Main.cutoff_tests, PureHeat.Main.cutoff_bond, PureHeat.Main.cutoff_segment, PureHeat.Main.uniform_stretch, PureHeat.Main.unique_trajectory, PureHeat.Main.chart_volume, PureHeat.Main.all_invariant_fields, PureHeat.Main.local_equilibrium, PureHeat.Main.infinite_preparation, PureHeat.Main.finite_integrals, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 71074 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

@@ -1,0 +1,52 @@
+Interface checked all 44 logical kernel declarations, including 3 theorems and 38 definitions.
+Checked module inventory for all 615 solution modules.
+Solution compiler helper PureHeat.Tree.val._unsafe_rec
+Solution compiler helper PureHeat.Tree.law._unsafe_rec
+Solution compiler helper PureHeat.Tree.all._unsafe_rec
+Solution compiler helper PureHeat.Tree.ctorIdx._impl
+Solution compiler helper PureHeat.Reply.forecast._unsafe_rec
+Solution compiler helper PureHeat.Reply.chain._unsafe_rec
+Solution checked all 6909 logical kernel declarations, including 5184 theorems and 1527 definitions.
+Exact theorem type checked for PureHeat.Main.canonical_scattering.
+Exact theorem type checked for PureHeat.Main.complete_sections.
+Exact theorem type checked for PureHeat.Main.autonomous_flow.
+Exact theorem type checked for PureHeat.Main.gibbs_flow.
+Exact theorem type checked for PureHeat.Main.heat_capacity.
+Exact theorem type checked for PureHeat.Main.open_constraints.
+Exact theorem type checked for PureHeat.Main.open_fourier.
+Exact theorem type checked for PureHeat.Main.diffusion.
+Exact theorem type checked for PureHeat.Main.heat_equation.
+Exact theorem type checked for PureHeat.Main.structure_factor.
+Exact theorem type checked for PureHeat.Main.distributed_current.
+Exact theorem type checked for PureHeat.Main.bond_current.
+Exact theorem type checked for PureHeat.Main.crossings.
+Exact theorem type checked for PureHeat.Main.segment_current.
+Exact theorem type checked for PureHeat.Main.green_kubo.
+Exact theorem type checked for PureHeat.Main.real_frequency.
+Exact theorem type checked for PureHeat.Main.iterated_heat_kernel.
+Exact theorem type checked for PureHeat.Main.fixed_subspace.
+Exact theorem type checked for PureHeat.Main.local_absolute_continuity.
+Exact theorem type checked for PureHeat.Main.full_group.
+Exact theorem type checked for PureHeat.Main.no_invariant_current.
+Exact theorem type checked for PureHeat.Main.open_minimum.
+Exact theorem type checked for PureHeat.Main.stretch_spectrum.
+Exact theorem type checked for PureHeat.Main.iterated_tests.
+Exact theorem type checked for PureHeat.Main.iterated_bond.
+Exact theorem type checked for PureHeat.Main.iterated_segment.
+Exact theorem type checked for PureHeat.Main.canonical_manifold.
+Exact theorem type checked for PureHeat.Main.liouville_gibbs.
+Exact theorem type checked for PureHeat.Main.infinite_gibbs.
+Exact theorem type checked for PureHeat.Main.smooth_cutoff.
+Exact theorem type checked for PureHeat.Main.cutoff_tests.
+Exact theorem type checked for PureHeat.Main.cutoff_bond.
+Exact theorem type checked for PureHeat.Main.cutoff_segment.
+Exact theorem type checked for PureHeat.Main.uniform_stretch.
+Exact theorem type checked for PureHeat.Main.unique_trajectory.
+Exact theorem type checked for PureHeat.Main.chart_volume.
+Exact theorem type checked for PureHeat.Main.all_invariant_fields.
+Exact theorem type checked for PureHeat.Main.local_equilibrium.
+Exact theorem type checked for PureHeat.Main.infinite_preparation.
+Exact theorem type checked for PureHeat.Main.finite_integrals.
+Challenge model checked all 544 logical kernel declarations, including 55 theorems and 462 definitions.
+40 independent statement placeholders, outside the solution.
+comparator.json declarations and dependencies match for 40 targets

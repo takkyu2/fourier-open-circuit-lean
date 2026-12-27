@@ -1,0 +1,10 @@
+PalomarSubmission e6254aed82dfc3bace3b4a7109c2c29a1cca56e8 PyYAML 6.0.2
+Checked UTC: 2026-12-27T08:09:15Z
+Metadata: v0.4 original substantive-development {'arxiv': ['math-ph', 'cond-mat.stat-mech'], 'msc2020': ['82C05', '82C70']}
+ORCID live check: valid (1 record: 0009-0002-7439-7066, checked_at=2026-12-27T08:09:15Z)
+Comparator: 40 targets, 3 axioms, no external_kernels
+License: LICENSE cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+Lean: leanprover/lean4:v4.36.0 Registry con-ron: v4.37.0-rc2
+Packages: 9 pinned (leanprover-community/mathlib4 @ fc4f59e577feb1a4956671bc04ac18aaaf8cd842)
+Sources: 618 Lean modules (module_required=True, max_lines=10000, issues=0). Challenge: 999 lines, 68561 bytes.
+Static checks passed.
